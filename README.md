@@ -36,8 +36,8 @@ dd($user);           // dumps $user and stops right here
 
 | larapack/dd | PHP        | symfony/var-dumper |
 |-------------|------------|--------------------|
-| 1.2         | 7.4 – 8.5  | 4.1 – 8.x          |
-| 1.1         | 5.x – 7.x  | any                |
+| 1.2.x       | 7.4 – 8.5  | 4.1 – 8.x          |
+| 1.1 and older | 5.x – 7.x  | any                |
 
 ### A note on `dd()`
 

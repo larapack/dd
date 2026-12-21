@@ -2,7 +2,7 @@
 
 All notable changes to `larapack/dd` are documented in this file.
 
-## [Unreleased]
+## [1.2.0] - Unreleased
 
 ### Changed
 - Requires PHP 7.4 or newer (tested on 7.4 to 8.5).
