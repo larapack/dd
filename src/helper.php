@@ -1,18 +1,33 @@
 <?php
 
 if (!function_exists('dd')) {
-    function dd()
+    /**
+     * Dump the given variables and end the script.
+     *
+     * Symfony VarDumper 4.1+ ships its own `dd()`, which is used when available.
+     *
+     * @param mixed ...$vars
+     */
+    function dd(...$vars)
     {
-        $args = func_get_args();
-        call_user_func_array('dump', $args);
-        die();
+        foreach ($vars as $var) {
+            dump($var);
+        }
+
+        exit(1);
     }
 }
 
 if (!function_exists('d')) {
-    function d()
+    /**
+     * Dump the given variables and keep the script running.
+     *
+     * @param mixed ...$vars
+     */
+    function d(...$vars)
     {
-        $args = func_get_args();
-        call_user_func_array('dump', $args);
+        foreach ($vars as $var) {
+            dump($var);
+        }
     }
 }
