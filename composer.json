@@ -1,19 +1,41 @@
 {
-  "name": "larapack/dd",
-  "description": "`dd` is a helper method in Laravel. This package will add the `dd` to your application.",
-  "version": "1.1",
-  "license": "MIT",
-  "type": "package",
-  "authors": [
-      {
-        "name": "Mark Topper",
-        "email": "hi@webman.io"
-      }
-  ],
-  "require": {
-    "symfony/var-dumper": "*"
-  },
-  "autoload": {
-    "files": ["src/helper.php"]
-  }
+    "name": "larapack/dd",
+    "description": "Adds the `dd()` and `d()` debug helpers to any PHP project, powered by Symfony VarDumper.",
+    "keywords": ["dd", "dump", "debug", "var-dumper", "helper", "laravel"],
+    "license": "MIT",
+    "type": "library",
+    "homepage": "https://github.com/larapack/dd",
+    "support": {
+        "issues": "https://github.com/larapack/dd/issues",
+        "source": "https://github.com/larapack/dd"
+    },
+    "authors": [
+        {
+            "name": "Mark Topper",
+            "email": "hi@webman.io"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "symfony/var-dumper": "^4.1 || ^5.0 || ^6.0 || ^7.0 || ^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5 || ^11.5 || ^12.0 || ^13.0"
+    },
+    "autoload": {
+        "files": ["src/helper.php"]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larapack\\Dd\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
 }
